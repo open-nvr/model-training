@@ -36,7 +36,7 @@ PROGRESS_S = int(os.environ.get("RUNNER_PROGRESS_S", "120"))
 MAX_FILE_MB = 90
 REPO = Path(__file__).resolve().parent
 WORK = Path(os.environ.get("RUNNER_WORK", Path.home() / "opennvr-work"))
-BRANCH = os.environ.get("RUNNER_BRANCH", "gpu-jobs")
+BRANCH = os.environ.get("RUNNER_BRANCH", "main")
 
 
 def now() -> str:
