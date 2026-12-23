@@ -40,7 +40,7 @@ if [ ! -f "$COCO/.ok" ]; then
   touch "$COCO/.ok"
 fi
 mkdir -p "$WORK/yolox-weights"
-for w in yolox_s yolox_m; do
+for w in yolox_tiny yolox_s yolox_m; do
   [ -s "$WORK/yolox-weights/$w.pth" ] || curl -fsSL -o "$WORK/yolox-weights/$w.pth" \
     "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/$w.pth"
 done
@@ -90,6 +90,16 @@ report_run() {
     "$PYX" -I "$TOOLS/eval_onnx.py" --model "$OUT/$name.onnx" --kind yolox --coco "$COCO" \
       --split "$split" --out "$OUT/eval-$name-$split.json" 2>&1 | grep -vE "^ Average|index|annotations|Done|DONE|Loading|Running|Evaluate|Accumul"
   done
+}
+
+# simplify_run SIZE: fold the leftover Shape nodes (onnxsim) so the Qualcomm
+# head split works on the export, and prove the output is unchanged (job 083
+# did this by hand for s and m). Writes <name>-sim.onnx next to the export.
+simplify_run() {
+  local name="$TASK-yolox-$1-1280"
+  VIRTUAL_ENV="$YV" uv pip install -q onnxsim==0.4.36
+  "$PYX" -I "$TOOLS/onnx_simplify.py" "$OUT/$name.onnx" "$OUT/$name-sim.onnx" | tee -a "$OUT/simplify.jsonl"
+  sha256sum "$OUT/$name-sim.onnx" | tee -a "$OUT/sha256.txt"
 }
 
 # The YOLO26n v1.0 model, scored by the same script on the same images.

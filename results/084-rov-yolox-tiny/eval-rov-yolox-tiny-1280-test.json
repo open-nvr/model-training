@@ -1,0 +1,1720 @@
+{
+ "model": "rov-yolox-tiny-1280.onnx",
+ "kind": "yolox",
+ "split": "test",
+ "images": 856,
+ "ms_per_image_onnxruntime": 139.9,
+ "providers": [
+  "CPUExecutionProvider"
+ ],
+ "AP50_95": 0.2505,
+ "AP50": 0.3801,
+ "per_class": {
+  "can_metal": {
+   "AP50": 0.53,
+   "AP50_95": 0.3237,
+   "boxes": 56
+  },
+  "tarp_plastic": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  },
+  "container_plastic": {
+   "AP50": 0.2574,
+   "AP50_95": 0.2317,
+   "boxes": 4
+  },
+  "bottle_plastic": {
+   "AP50": 0.2077,
+   "AP50_95": 0.1265,
+   "boxes": 137
+  },
+  "tube_cement": {
+   "AP50": 0.0899,
+   "AP50_95": 0.0631,
+   "boxes": 31
+  },
+  "plant": {
+   "AP50": 0.121,
+   "AP50_95": 0.0586,
+   "boxes": 6
+  },
+  "container_middle_size_metal": {
+   "AP50": 0.0,
+   "AP50_95": 0.0,
+   "boxes": 6
+  },
+  "animal_etc": {
+   "AP50": 0.7829,
+   "AP50_95": 0.5404,
+   "boxes": 308
+  },
+  "animal_sponge": {
+   "AP50": 0.1352,
+   "AP50_95": 0.0744,
+   "boxes": 77
+  },
+  "bottle_glass": {
+   "AP50": 0.5832,
+   "AP50_95": 0.3957,
+   "boxes": 167
+  },
+  "wreckage_metal": {
+   "AP50": 0.0005,
+   "AP50_95": 0.0003,
+   "boxes": 4
+  },
+  "unknown_instance": {
+   "AP50": 0.0174,
+   "AP50_95": 0.0059,
+   "boxes": 45
+  },
+  "pipe_plastic": {
+   "AP50": 0.3239,
+   "AP50_95": 0.1664,
+   "boxes": 48
+  },
+  "net_plastic": {
+   "AP50": 0.31,
+   "AP50_95": 0.1241,
+   "boxes": 50
+  },
+  "animal_shells": {
+   "AP50": 0.3133,
+   "AP50_95": 0.1951,
+   "boxes": 58
+  },
+  "rope_fiber": {
+   "AP50": 0.2604,
+   "AP50_95": 0.0934,
+   "boxes": 172
+  },
+  "animal_urchin": {
+   "AP50": 0.7637,
+   "AP50_95": 0.4138,
+   "boxes": 861
+  },
+  "cup_plastic": {
+   "AP50": 0.29,
+   "AP50_95": 0.196,
+   "boxes": 38
+  },
+  "brick_clay": {
+   "AP50": 0.2214,
+   "AP50_95": 0.1345,
+   "boxes": 57
+  },
+  "bag_plastic": {
+   "AP50": 0.0,
+   "AP50_95": 0.0,
+   "boxes": 183
+  },
+  "sanitaries_plastic": {
+   "AP50": 1.0,
+   "AP50_95": 0.6381,
+   "boxes": 4
+  },
+  "clothing_fiber": {
+   "AP50": 0.1401,
+   "AP50_95": 0.1191,
+   "boxes": 23
+  },
+  "cup_ceramic": {
+   "AP50": 1.0,
+   "AP50_95": 0.6924,
+   "boxes": 4
+  },
+  "boot_rubber": {
+   "AP50": 0.2564,
+   "AP50_95": 0.1988,
+   "boxes": 34
+  },
+  "tire_rubber": {
+   "AP50": 0.8288,
+   "AP50_95": 0.6058,
+   "boxes": 368
+  },
+  "jar_glass": {
+   "AP50": 0.0561,
+   "AP50_95": 0.0337,
+   "boxes": 2
+  },
+  "rov_cable": {
+   "AP50": 0.6534,
+   "AP50_95": 0.3155,
+   "boxes": 42
+  },
+  "rov_tortuga": {
+   "AP50": 1.0,
+   "AP50_95": 0.8257,
+   "boxes": 4
+  },
+  "branch_wood": {
+   "AP50": 0.1531,
+   "AP50_95": 0.0649,
+   "boxes": 14
+  },
+  "furniture_wood": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  },
+  "snack_wrapper_plastic": {
+   "AP50": 0.6154,
+   "AP50_95": 0.3242,
+   "boxes": 28
+  },
+  "lid_plastic": {
+   "AP50": 0.0,
+   "AP50_95": 0.0,
+   "boxes": 16
+  },
+  "cardboard_paper": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  },
+  "rope_plastic": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  },
+  "cable_metal": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  },
+  "animal_fish": {
+   "AP50": 0.053,
+   "AP50_95": 0.0226,
+   "boxes": 85
+  },
+  "snack_wrapper_paper": {
+   "AP50": 0.0,
+   "AP50_95": 0.0,
+   "boxes": 4
+  },
+  "rov_vehicle_leg": {
+   "AP50": 0.9578,
+   "AP50_95": 0.7747,
+   "boxes": 32
+  },
+  "rov_bluerov": {
+   "AP50": 1.0,
+   "AP50_95": 0.7577,
+   "boxes": 6
+  },
+  "animal_starfish": {
+   "AP50": -1,
+   "AP50_95": -1,
+   "boxes": 0
+  }
+ },
+ "sweep": {
+  "0.1": {
+   "mean_P": 0.357,
+   "mean_R": 0.435,
+   "mean_F1": 0.392,
+   "per_class": {
+    "can_metal": {
+     "R": 0.554,
+     "P": 0.449
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": 0.0
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 0.5
+    },
+    "bottle_plastic": {
+     "R": 0.321,
+     "P": 0.31
+    },
+    "tube_cement": {
+     "R": 0.097,
+     "P": 0.136
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.075
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "animal_etc": {
+     "R": 0.773,
+     "P": 0.686
+    },
+    "animal_sponge": {
+     "R": 0.481,
+     "P": 0.117
+    },
+    "bottle_glass": {
+     "R": 0.599,
+     "P": 0.595
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.244,
+     "P": 0.036
+    },
+    "pipe_plastic": {
+     "R": 0.312,
+     "P": 0.714
+    },
+    "net_plastic": {
+     "R": 0.56,
+     "P": 0.318
+    },
+    "animal_shells": {
+     "R": 0.414,
+     "P": 0.155
+    },
+    "rope_fiber": {
+     "R": 0.483,
+     "P": 0.244
+    },
+    "animal_urchin": {
+     "R": 0.686,
+     "P": 0.857
+    },
+    "cup_plastic": {
+     "R": 0.316,
+     "P": 0.444
+    },
+    "brick_clay": {
+     "R": 0.246,
+     "P": 0.226
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.667
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.037
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 0.667
+    },
+    "boot_rubber": {
+     "R": 0.441,
+     "P": 0.211
+    },
+    "tire_rubber": {
+     "R": 0.793,
+     "P": 0.839
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.69,
+     "P": 0.509
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.025
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.679,
+     "P": 0.514
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.059,
+     "P": 0.208
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 0.968
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.15": {
+   "mean_P": 0.392,
+   "mean_R": 0.422,
+   "mean_F1": 0.406,
+   "per_class": {
+    "can_metal": {
+     "R": 0.554,
+     "P": 0.5
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": 0.0
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 0.5
+    },
+    "bottle_plastic": {
+     "R": 0.277,
+     "P": 0.314
+    },
+    "tube_cement": {
+     "R": 0.097,
+     "P": 0.176
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.097
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.76,
+     "P": 0.731
+    },
+    "animal_sponge": {
+     "R": 0.468,
+     "P": 0.129
+    },
+    "bottle_glass": {
+     "R": 0.593,
+     "P": 0.643
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.178,
+     "P": 0.033
+    },
+    "pipe_plastic": {
+     "R": 0.25,
+     "P": 0.706
+    },
+    "net_plastic": {
+     "R": 0.52,
+     "P": 0.382
+    },
+    "animal_shells": {
+     "R": 0.414,
+     "P": 0.194
+    },
+    "rope_fiber": {
+     "R": 0.453,
+     "P": 0.286
+    },
+    "animal_urchin": {
+     "R": 0.669,
+     "P": 0.888
+    },
+    "cup_plastic": {
+     "R": 0.316,
+     "P": 0.522
+    },
+    "brick_clay": {
+     "R": 0.246,
+     "P": 0.259
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.043
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 0.667
+    },
+    "boot_rubber": {
+     "R": 0.412,
+     "P": 0.237
+    },
+    "tire_rubber": {
+     "R": 0.777,
+     "P": 0.854
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.643,
+     "P": 0.509
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.036
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.643,
+     "P": 0.581
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.047,
+     "P": 0.235
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.2": {
+   "mean_P": 0.407,
+   "mean_R": 0.405,
+   "mean_F1": 0.406,
+   "per_class": {
+    "can_metal": {
+     "R": 0.554,
+     "P": 0.534
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": 0.0
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 0.5
+    },
+    "bottle_plastic": {
+     "R": 0.241,
+     "P": 0.317
+    },
+    "tube_cement": {
+     "R": 0.097,
+     "P": 0.214
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.115
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.744,
+     "P": 0.746
+    },
+    "animal_sponge": {
+     "R": 0.455,
+     "P": 0.139
+    },
+    "bottle_glass": {
+     "R": 0.593,
+     "P": 0.669
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.133,
+     "P": 0.029
+    },
+    "pipe_plastic": {
+     "R": 0.25,
+     "P": 0.8
+    },
+    "net_plastic": {
+     "R": 0.46,
+     "P": 0.426
+    },
+    "animal_shells": {
+     "R": 0.414,
+     "P": 0.238
+    },
+    "rope_fiber": {
+     "R": 0.384,
+     "P": 0.304
+    },
+    "animal_urchin": {
+     "R": 0.654,
+     "P": 0.901
+    },
+    "cup_plastic": {
+     "R": 0.237,
+     "P": 0.45
+    },
+    "brick_clay": {
+     "R": 0.228,
+     "P": 0.295
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.055
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "boot_rubber": {
+     "R": 0.353,
+     "P": 0.231
+    },
+    "tire_rubber": {
+     "R": 0.753,
+     "P": 0.86
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.619,
+     "P": 0.553
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.043
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.536,
+     "P": 0.556
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.035,
+     "P": 0.25
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.25": {
+   "mean_P": 0.444,
+   "mean_R": 0.395,
+   "mean_F1": 0.418,
+   "per_class": {
+    "can_metal": {
+     "R": 0.554,
+     "P": 0.585
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": 0.0
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.219,
+     "P": 0.337
+    },
+    "tube_cement": {
+     "R": 0.097,
+     "P": 0.273
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.143
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.744,
+     "P": 0.766
+    },
+    "animal_sponge": {
+     "R": 0.442,
+     "P": 0.147
+    },
+    "bottle_glass": {
+     "R": 0.581,
+     "P": 0.688
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.089,
+     "P": 0.021
+    },
+    "pipe_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.4,
+     "P": 0.455
+    },
+    "animal_shells": {
+     "R": 0.414,
+     "P": 0.276
+    },
+    "rope_fiber": {
+     "R": 0.326,
+     "P": 0.313
+    },
+    "animal_urchin": {
+     "R": 0.638,
+     "P": 0.907
+    },
+    "cup_plastic": {
+     "R": 0.237,
+     "P": 0.5
+    },
+    "brick_clay": {
+     "R": 0.228,
+     "P": 0.361
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.06
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "boot_rubber": {
+     "R": 0.324,
+     "P": 0.25
+    },
+    "tire_rubber": {
+     "R": 0.736,
+     "P": 0.871
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.595,
+     "P": 0.641
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.055
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.5,
+     "P": 0.636
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.024,
+     "P": 0.222
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.3": {
+   "mean_P": 0.481,
+   "mean_R": 0.387,
+   "mean_F1": 0.429,
+   "per_class": {
+    "can_metal": {
+     "R": 0.554,
+     "P": 0.646
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": 0.0
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.219,
+     "P": 0.375
+    },
+    "tube_cement": {
+     "R": 0.097,
+     "P": 0.333
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.176
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.731,
+     "P": 0.787
+    },
+    "animal_sponge": {
+     "R": 0.429,
+     "P": 0.161
+    },
+    "bottle_glass": {
+     "R": 0.563,
+     "P": 0.691
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.089,
+     "P": 0.024
+    },
+    "pipe_plastic": {
+     "R": 0.208,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.34,
+     "P": 0.447
+    },
+    "animal_shells": {
+     "R": 0.379,
+     "P": 0.306
+    },
+    "rope_fiber": {
+     "R": 0.302,
+     "P": 0.34
+    },
+    "animal_urchin": {
+     "R": 0.614,
+     "P": 0.91
+    },
+    "cup_plastic": {
+     "R": 0.237,
+     "P": 0.6
+    },
+    "brick_clay": {
+     "R": 0.211,
+     "P": 0.387
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.07
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "boot_rubber": {
+     "R": 0.324,
+     "P": 0.282
+    },
+    "tire_rubber": {
+     "R": 0.72,
+     "P": 0.883
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.595,
+     "P": 0.694
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.061
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.5,
+     "P": 0.7
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": null
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.024,
+     "P": 0.4
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.35": {
+   "mean_P": 0.515,
+   "mean_R": 0.376,
+   "mean_F1": 0.435,
+   "per_class": {
+    "can_metal": {
+     "R": 0.536,
+     "P": 0.698
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": null
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.204,
+     "P": 0.424
+    },
+    "tube_cement": {
+     "R": 0.065,
+     "P": 0.286
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.2
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.718,
+     "P": 0.789
+    },
+    "animal_sponge": {
+     "R": 0.403,
+     "P": 0.163
+    },
+    "bottle_glass": {
+     "R": 0.551,
+     "P": 0.724
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.089,
+     "P": 0.028
+    },
+    "pipe_plastic": {
+     "R": 0.167,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.26,
+     "P": 0.448
+    },
+    "animal_shells": {
+     "R": 0.362,
+     "P": 0.339
+    },
+    "rope_fiber": {
+     "R": 0.297,
+     "P": 0.378
+    },
+    "animal_urchin": {
+     "R": 0.603,
+     "P": 0.92
+    },
+    "cup_plastic": {
+     "R": 0.237,
+     "P": 0.6
+    },
+    "brick_clay": {
+     "R": 0.211,
+     "P": 0.429
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 0.8
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.081
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "boot_rubber": {
+     "R": 0.324,
+     "P": 0.297
+    },
+    "tire_rubber": {
+     "R": 0.704,
+     "P": 0.893
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.571,
+     "P": 0.706
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.083
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.429,
+     "P": 0.706
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": null
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.024,
+     "P": 0.5
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.938,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.4": {
+   "mean_P": 0.526,
+   "mean_R": 0.366,
+   "mean_F1": 0.431,
+   "per_class": {
+    "can_metal": {
+     "R": 0.518,
+     "P": 0.744
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": null
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.19,
+     "P": 0.426
+    },
+    "tube_cement": {
+     "R": 0.065,
+     "P": 0.286
+    },
+    "plant": {
+     "R": 0.5,
+     "P": 0.214
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.708,
+     "P": 0.804
+    },
+    "animal_sponge": {
+     "R": 0.377,
+     "P": 0.167
+    },
+    "bottle_glass": {
+     "R": 0.539,
+     "P": 0.75
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.044,
+     "P": 0.016
+    },
+    "pipe_plastic": {
+     "R": 0.167,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.22,
+     "P": 0.458
+    },
+    "animal_shells": {
+     "R": 0.345,
+     "P": 0.364
+    },
+    "rope_fiber": {
+     "R": 0.279,
+     "P": 0.397
+    },
+    "animal_urchin": {
+     "R": 0.583,
+     "P": 0.924
+    },
+    "cup_plastic": {
+     "R": 0.211,
+     "P": 0.571
+    },
+    "brick_clay": {
+     "R": 0.193,
+     "P": 0.5
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.097
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "boot_rubber": {
+     "R": 0.324,
+     "P": 0.314
+    },
+    "tire_rubber": {
+     "R": 0.696,
+     "P": 0.905
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.571,
+     "P": 0.727
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.103
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.393,
+     "P": 0.733
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": null
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.012,
+     "P": 0.333
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.906,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.45": {
+   "mean_P": 0.534,
+   "mean_R": 0.354,
+   "mean_F1": 0.426,
+   "per_class": {
+    "can_metal": {
+     "R": 0.518,
+     "P": 0.784
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": null
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.19,
+     "P": 0.433
+    },
+    "tube_cement": {
+     "R": 0.032,
+     "P": 0.2
+    },
+    "plant": {
+     "R": 0.333,
+     "P": 0.182
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.698,
+     "P": 0.817
+    },
+    "animal_sponge": {
+     "R": 0.377,
+     "P": 0.182
+    },
+    "bottle_glass": {
+     "R": 0.533,
+     "P": 0.802
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.022,
+     "P": 0.009
+    },
+    "pipe_plastic": {
+     "R": 0.167,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.2,
+     "P": 0.476
+    },
+    "animal_shells": {
+     "R": 0.345,
+     "P": 0.385
+    },
+    "rope_fiber": {
+     "R": 0.262,
+     "P": 0.413
+    },
+    "animal_urchin": {
+     "R": 0.568,
+     "P": 0.937
+    },
+    "cup_plastic": {
+     "R": 0.184,
+     "P": 0.583
+    },
+    "brick_clay": {
+     "R": 0.193,
+     "P": 0.579
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.125
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "boot_rubber": {
+     "R": 0.324,
+     "P": 0.344
+    },
+    "tire_rubber": {
+     "R": 0.674,
+     "P": 0.912
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.548,
+     "P": 0.719
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.115
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.357,
+     "P": 0.769
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": null
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.012,
+     "P": 0.333
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.906,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  },
+  "0.5": {
+   "mean_P": 0.546,
+   "mean_R": 0.342,
+   "mean_F1": 0.42,
+   "per_class": {
+    "can_metal": {
+     "R": 0.5,
+     "P": 0.778
+    },
+    "tarp_plastic": {
+     "R": null,
+     "P": null
+    },
+    "container_plastic": {
+     "R": 0.25,
+     "P": 1.0
+    },
+    "bottle_plastic": {
+     "R": 0.175,
+     "P": 0.5
+    },
+    "tube_cement": {
+     "R": 0.032,
+     "P": 0.2
+    },
+    "plant": {
+     "R": 0.167,
+     "P": 0.111
+    },
+    "container_middle_size_metal": {
+     "R": 0.0,
+     "P": null
+    },
+    "animal_etc": {
+     "R": 0.672,
+     "P": 0.828
+    },
+    "animal_sponge": {
+     "R": 0.377,
+     "P": 0.195
+    },
+    "bottle_glass": {
+     "R": 0.533,
+     "P": 0.832
+    },
+    "wreckage_metal": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "unknown_instance": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "pipe_plastic": {
+     "R": 0.167,
+     "P": 1.0
+    },
+    "net_plastic": {
+     "R": 0.14,
+     "P": 0.389
+    },
+    "animal_shells": {
+     "R": 0.328,
+     "P": 0.396
+    },
+    "rope_fiber": {
+     "R": 0.262,
+     "P": 0.455
+    },
+    "animal_urchin": {
+     "R": 0.54,
+     "P": 0.949
+    },
+    "cup_plastic": {
+     "R": 0.184,
+     "P": 0.583
+    },
+    "brick_clay": {
+     "R": 0.193,
+     "P": 0.611
+    },
+    "bag_plastic": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "sanitaries_plastic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "clothing_fiber": {
+     "R": 0.13,
+     "P": 0.15
+    },
+    "cup_ceramic": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "boot_rubber": {
+     "R": 0.294,
+     "P": 0.333
+    },
+    "tire_rubber": {
+     "R": 0.655,
+     "P": 0.927
+    },
+    "jar_glass": {
+     "R": 0.0,
+     "P": 0.0
+    },
+    "rov_cable": {
+     "R": 0.524,
+     "P": 0.759
+    },
+    "rov_tortuga": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "branch_wood": {
+     "R": 0.214,
+     "P": 0.143
+    },
+    "furniture_wood": {
+     "R": null,
+     "P": null
+    },
+    "snack_wrapper_plastic": {
+     "R": 0.357,
+     "P": 0.833
+    },
+    "lid_plastic": {
+     "R": 0.0,
+     "P": null
+    },
+    "cardboard_paper": {
+     "R": null,
+     "P": null
+    },
+    "rope_plastic": {
+     "R": null,
+     "P": null
+    },
+    "cable_metal": {
+     "R": null,
+     "P": 0.0
+    },
+    "animal_fish": {
+     "R": 0.012,
+     "P": 0.5
+    },
+    "snack_wrapper_paper": {
+     "R": 0.0,
+     "P": null
+    },
+    "rov_vehicle_leg": {
+     "R": 0.906,
+     "P": 1.0
+    },
+    "rov_bluerov": {
+     "R": 1.0,
+     "P": 1.0
+    },
+    "animal_starfish": {
+     "R": null,
+     "P": null
+    }
+   }
+  }
+ },
+ "best_F1_threshold": 0.35
+}

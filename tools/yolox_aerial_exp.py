@@ -1,6 +1,6 @@
 """YOLOX experiment: the ten aerial classes at 1280 px, fine-tuned from COCO.
 
-Environment: AERIAL_SIZE (s or m), AERIAL_COCO (the yolo2coco.py folder),
+Environment: AERIAL_SIZE (tiny, s or m), AERIAL_COCO (the yolo2coco.py folder),
 AERIAL_EPOCHS (default 60), AERIAL_MAX_LABELS (default 1000),
 AERIAL_OUTPUT (where checkpoints go).
 """
@@ -28,7 +28,9 @@ class Exp(BaseExp):
     def __init__(self):
         super().__init__()
         size = os.environ.get("AERIAL_SIZE", "m")
-        self.depth, self.width = {"s": (0.33, 0.50), "m": (0.67, 0.75)}[size]
+        # tiny is Megvii's YOLOX-tiny (depth 0.33, width 0.375): about half the
+        # work of s per frame, for a box that runs the detector on its CPU.
+        self.depth, self.width = {"tiny": (0.33, 0.375), "s": (0.33, 0.50), "m": (0.67, 0.75)}[size]
         task = os.environ.get("YX_TASK", "aerial")
         self.exp_name = f"{task}_yolox_{size}_1280"
         self.data_dir = os.environ["AERIAL_COCO"]

@@ -1,0 +1,1 @@
+{"in": "/home/ubuntu/opennvr-ours/results/084-rov-yolox-tiny/rov-yolox-tiny-1280.onnx", "out": "/home/ubuntu/opennvr-ours/results/084-rov-yolox-tiny/rov-yolox-tiny-1280-sim.onnx", "nodes_before": 326, "nodes_after": 275, "shape_nodes_left": 0, "output": [1, 33600, 45], "max_abs_diff": 0.0}
