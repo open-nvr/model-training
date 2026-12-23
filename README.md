@@ -18,8 +18,8 @@ Trained on SeaDronesSee and UAV-OBB, merged into one set of class names.
 | Model | Licence | Validation (1,765 images) | Test (16 images) | ONNX |
 | --- | --- | --- | --- | --- |
 | YOLO26n | AGPL-3.0 | 0.816 / 0.567 | 0.854 / 0.657 | 10 MB |
-| YOLOX-s | Apache-2.0 | 0.836 / 0.568 | 0.865 / 0.640 | 36 MB |
-| YOLOX-m | Apache-2.0 | 0.847 / 0.583 | 0.871 / 0.655 | 101 MB |
+| YOLOX-s | AGPL-3.0-or-later | 0.836 / 0.568 | 0.865 / 0.640 | 36 MB |
+| YOLOX-m | AGPL-3.0-or-later | 0.847 / 0.583 | 0.871 / 0.655 | 101 MB |
 
 ### ROV
 
@@ -28,8 +28,8 @@ Trained on the SeaClear Marine Debris Dataset.
 | Model | Licence | Validation (862 images) | Test (856 images) | ONNX |
 | --- | --- | --- | --- | --- |
 | YOLO26n | AGPL-3.0 | 0.471 / 0.323 | 0.307 / 0.216 | 10 MB |
-| YOLOX-s | Apache-2.0 | 0.490 / 0.328 | 0.413 / 0.278 | 36 MB |
-| YOLOX-m | Apache-2.0 | 0.510 / 0.358 | 0.429 / 0.308 | 101 MB |
+| YOLOX-s | AGPL-3.0-or-later | 0.490 / 0.328 | 0.413 / 0.278 | 36 MB |
+| YOLOX-m | AGPL-3.0-or-later | 0.510 / 0.358 | 0.429 / 0.308 | 101 MB |
 
 ### How far to trust these numbers
 
@@ -70,7 +70,7 @@ Jobs `050`, `052`, `063` and `075` are a separate piece of work that shared the 
 
 The recipe needs one NVIDIA GPU. The runs here used an L40S (46 GB) with 20 GB of disk, which is tight: the jobs delete archives as they go for that reason.
 
-1. On the GPU machine, run `setup.sh`. It clones the repository, asks for a GitHub token that may push to it, and starts `runner.py` in tmux. The runs recorded here were made from the fork and branch the work started on (`Emart29/open-nvr`, `gpu-jobs`); set `RUNNER_BRANCH` to run from another branch.
+1. On the GPU machine, run `setup.sh`. It clones the repository, asks for a GitHub token that may push to it, and starts `runner.py` in tmux. The runs recorded here were made from the branch the work started on (`gpu-jobs`); set `RUNNER_BRANCH` to run from another branch.
 2. Push a job script to `jobs/`. The runner runs each job that has no result yet, one at a time, and pushes `results/<job>/` back, with the log updated every two minutes while it runs.
 3. Stop the runner with `touch STOP` in the clone, and delete the stored token afterwards.
 
@@ -109,10 +109,10 @@ The training images are not in this repository; the jobs download them. The two 
 
 ## Licences
 
-- YOLOX models and weights: Apache-2.0 (derivatives of Megvii's YOLOX).
+- YOLOX models and weights trained here: AGPL-3.0-or-later, Copyright (c) 2026 OpenNVR, with a commercial licence available from contact@opennvr.org for a product that cannot ship AGPL. They are trained from Megvii's YOLOX code and COCO weights (Apache-2.0, Copyright (c) 2021-2022 Megvii Inc.), whose notice travels with them.
 - YOLO26 models and weights: AGPL-3.0 (derivatives of Ultralytics YOLO26).
 - Scripts in `jobs/`, `tools/`, `runner.py` and `setup.sh`: AGPL-3.0, like the main project (see `LICENSE`).
 
 ## Credit
 
-The training, the tools and the runner are the work of [Emart29](https://github.com/Emart29). The Qualcomm quantisation was done by the OpenNVR team.
+The training, the tools, the runner and the Qualcomm quantisation are the work of the OpenNVR team.
